@@ -1,0 +1,99 @@
+body{
+    background: #3F5EFB;
+background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+    height: 100vh;
+    display: flex;
+}
+.Container{
+    margin: auto;
+    padding: 90px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+}
+.box{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(0, 0, 0);
+}
+input{
+    padding: 10px;
+    border: 2px solid rgb(0, 0, 0);
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    font-size: 16px;
+}
+button{
+    padding: 10px 20px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-bottom-right-radius: 30px;
+    border-top-right-radius: 30px;
+    cursor: pointer ;
+    font-size: 18px;
+}
+button:hover{
+    transition-duration: 1s;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+#taskList{
+    list-style-type: none;
+    padding: 0;
+    margin-top: 40px;
+    text-align: left;
+}
+#taskList li{
+    list-style-type: none;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    background-color: rgb(196, 0, 118);
+    color: white;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 7px rgba(0, 0, 1, 0.1);
+}
+#taskList :hover{
+    background-color: rgb(128, 0, 128);
+    transition-duration: 1s;
+    box-shadow: 0 4px 12px rgba(0, 0, 1, 0.2);
+    color: rgb(255, 0, 111);
+}
+#taskList button{
+    background-color: rgb(255, 0, 111);
+    border: none;
+    color: white;
+    padding: 5px;
+    border-radius: 2px;
+    cursor: pointer;
+    font-size: 14px;
+}
+#taskList button:hover{
+    background-color: rgb(0, 0, 0);
+    transition-duration: 1s;
+    color: white;
+}
+#taskList li.completed {
+    background-color: #6c757d !important; 
+    color: #aaa; 
+    text-decoration: line-through; 
+    opacity: 0.6; 
+    transition: all 0.3s ease; 
+}
+
+#taskList li.completed span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+#taskList li.delete {
+    background-color: #dc3545;
+    color: white;
+    opacity: 1s;
+    transition: 1s ease;
+}
