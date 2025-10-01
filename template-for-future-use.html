@@ -1,0 +1,43 @@
+<video id="v0" preload="auto" muted>
+    <source src="sample.mp4" type="video/mp4">
+ </video>
+
+<style>
+    
+    #set-height {
+      height: 300vh; 
+      background: linear-gradient(to bottom, #ffffff, #cccccc);
+    }
+ 
+    #v0 {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+  </style>
+  
+  <script>
+    var vid = document.getElementById('v0');
+    var setHeight = document.getElementById("set-height");
+    var playbackConst = 1000; 
+    vid.addEventListener('loadedmetadata', function () {
+    
+      setHeight.style.height = (vid.duration * playbackConst) + "px";
+      console.log("Video Duration: ", vid.duration);
+      scrollPlay(); 
+    });
+    function scrollPlay() {
+      let scrollTop = window.scrollY || document.documentElement.scrollTop;
+      let maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      let scrollFraction = scrollTop / maxScroll;
+     
+      vid.currentTime = vid.duration * scrollFraction;
+      requestAnimationFrame(scrollPlay);
+    }
+   
+    requestAnimationFrame(scrollPlay);
+  </script>
+
